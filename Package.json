@@ -1,0 +1,18 @@
+{
+  "name": "world-news-frontpage-dec-6-2026",
+  "version": "1.0.0",
+  "description": "Front page world news summary for Sunday, December 6, 2026",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx tsx index.ts",
+    "build": "npx tsx index.ts"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.1"
+  }
+}
